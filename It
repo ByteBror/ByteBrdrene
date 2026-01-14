@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ByteBrødrene – IT Løsninger</title>
+
+<style>
+:root{
+  --primary:#0a2540;
+  --secondary:#0d3b66;
+  --accent:#4da3ff;
+  --bg:#f4f6f8;
+  --dark:#081c33;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:#333;
+  line-height:1.6;
+}
+
+/* Navigation */
+nav{
+  background:var(--dark);
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav .logo{
+  color:white;
+  font-size:1.3rem;
+  font-weight:bold;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:20px;
+}
+
+nav a:hover{
+  color:var(--accent);
+}
+
+/* Hero */
+header{
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  color:white;
+  padding:100px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-size:3rem;
+  margin-bottom:15px;
+}
+
+header p{
+  max-width:700px;
+  margin:auto;
+  font-size:1.2rem;
+}
+
+header a{
+  display:inline-block;
+  margin-top:30px;
+  padding:15px 35px;
+  background:var(--accent);
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+}
+
+/* Sections */
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+h2{
+  text-align:center;
+  margin-bottom:50px;
+  color:var(--primary);
+}
+
+/* Services */
+.services{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card h3{
+  margin-bottom:15px;
+  color:var(--secondary);
+}
+
+/* Contact */
+.contact{
+  background:white;
+  padding:40px;
+  border-radius:15px;
+  text-align:center;
+  box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.contact a{
+  display:inline-block;
+  margin-top:20px;
+  padding:15px 30px;
+  background:var(--primary);
+  color:white;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:bold;
+}
+
+/* Footer */
+footer{
+  background:var(--dark);
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">ByteBrødrene</div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#contact">Kontakt</a>
+  </div>
+</nav>
+
+<header>
+  <h1>ByteBrødrene</h1>
+  <p>Professionelle IT-løsninger inden for web, support og systemer</p>
+  <a href="#contact">Kontakt os</a>
+</header>
+
+<section id="services">
+  <h2>Vores Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Webudvikling</h3>
+      <p>Moderne
